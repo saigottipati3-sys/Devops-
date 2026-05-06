@@ -1,0 +1,47 @@
+#IAAS                                 
+--> full form of infrastructure as a service
+-->iaas provides virtual services (v.s),storage and networking through the internet
+FLOW CHAT WAY 
+Rent Cloud Server
+       ↓
+Install Operating System
+       ↓
+Deploy Application
+       ↓
+Users Access Application
+EXAMPLES OF IAAS 
+* for using online games 
+-->iaas provides *fast services
+                 *large storage 
+                 *Networking
+
+#PAAS 
+-->full form of platform as a service
+-->cloud platform to bulid code or test and deployment applications
+-->No need manages hardware
+#FLOW CHART 
+Developer → Upload Code → PaaS Platform → Application Runs 
+--> paas is cloud services provides 
+*os
+*runtime environment
+*data base 
+*deployment Tools
+*server management
+
+
+#SAAS
+-->full form of software as a service
+-->Ready and made software avaliable through the internet
+--> user frindly without iaas 
+HOW COMPANIES USES SAAS?
+*schools -  online classes
+*banks   -  zoom & video meatings
+ETC..
+
+#what is AWS region and how many have ?
+-->AWs creates reghions in different countries so, users can run applications near their customers. & as per 2026 year ,amazon web services ha more than 35 AWS regions worldwide
+#what is availability Zone ?
+--> Inside one aws region :
+*multiple data centers 
+
+
